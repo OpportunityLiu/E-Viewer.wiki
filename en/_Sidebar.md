@@ -9,4 +9,5 @@
   * [Tips for Xbox gamepad users](./Tips#tips-for-xbox-gamepad-users)
   
 # Other languages
-[简体中文](./主页)
+* [简体中文](./主页)
+* [한국어](./홈)
